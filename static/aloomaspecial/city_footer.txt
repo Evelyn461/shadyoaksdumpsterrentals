@@ -1,0 +1,50 @@
+ <br><br><br><br>
+    <div class="containeralooma" id="contact">
+        <section class="boxalooma">
+        <div class="row">
+            <div class="col-12">
+                <h2 class="template4 h2alooma" style="margin-left: 400px; font-size: larger; font-family: Verdana, Geneva, Tahoma, sans-serif;">Frequently Asked Questions</h2>
+                <h4 class="template4 palooma" style="font-size:medium;">Do I need a permit?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">If the dumpster is placed on private property, no permit is needed. Placement on public streets may require a local permit.</p>
+                <h4 class="template4 palooma" style="font-size:large;">How long can I keep the dumpster?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">Standard rental is 7 days, but we offer flexible terms based on your project needs.</p>
+                <h4 class="template4 palooma" style="font-size:large;">Can I get same-day delivery?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">Yes. If you call before noon, we can often arrange same-day delivery depending on availability.</p>
+                <h4 class="template4 palooma" style="font-size:large;">Can I dispose of heavy materials like concrete or asphalt?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">Yes, our construction dumpsters are designed for heavy debris. Contact us for details on weight limits.</p>
+                <h4 class="template4 palooma" style="font-size:large;">In an emergency, how fast is "fast"?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">We prioritize emergency calls for fire, flood, and storm damage. While we can’t break the laws of physics, we do offer same day dumpster rental whenever possible. The sooner you call us, the sooner we can get a truck moving.</p>
+                <h4 class="template4 palooma" style="font-size:large;">I've never rented a dumpster. Is it difficult?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">Not at all! It’s as easy as making a phone call. We’ll talk about your project, recommend a size, schedule a delivery, and you’re all set. We handle all the logistics.</p>
+                <div class="callalooma mx-auto"><a href="tel:820-218-6680">Click Here To Call Us (820) 218-6680</a></div>
+            </div>
+        </div>
+        </section>
+       </div>
+
+    <br><br><br><br>
+    <div class="containeralooma">
+        <section class="boxalooma" style="text-align: center;">
+        <h2 class="heading-with-line template4 h2alooma">#State Insights: Population,<br> Zip Codes, Influence, and Service Areas</h2>
+        <p>aloomaidcontentscity</p>
+        <p style="color:black;">Zip Codes in #State that we also serve: <i>aloomaidzip</i></p>
+        </section>
+    </div>
+
+    <br><br><br><br>
+    <div class="containeralooma" style="background-color: transparent; width: 100%;">
+        <section class="boxalooma" style="text-align: center;">
+        <h2 class="heading-with-line template4 h2alooma">Cities Close To #State That We Also Serve</h2>
+        <div class="row">
+            aloomaidcitycloseto
+        </div>
+        <br><br>
+        aloomaidembeddedmap
+        </section>
+    </div>
